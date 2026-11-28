@@ -1,6 +1,6 @@
 # Mukesh Rudravaram — Portfolio
 
-**Version 3.0** · [v1](https://mukeshhchandra.github.io/Mukesh-Chandra-Portfolio-v1.1/v1.html) · [v2](https://mukeshhchandra.github.io/Mukesh-Chandra-Portfolio-v1.1/v2.html) · [Changelog](CHANGELOG.md) · [License](LICENSE) · [Resume (PDF)](resume.pdf)
+**Version 3.1** · [v1](https://mukeshhchandra.github.io/Mukesh-Chandra-Portfolio-v1.1/v1.html) · [v2](https://mukeshhchandra.github.io/Mukesh-Chandra-Portfolio-v1.1/v2.html) · [Changelog](CHANGELOG.md) · [License](LICENSE) · [Resume (PDF)](resume.pdf)
 
 Personal portfolio of **Naga Mukesh Chandra Naidu Rudravaram**, a Data & BI Analyst in the San Francisco Bay Area. SQL, Python and Power BI across retail, supply chain and sales analytics.
 

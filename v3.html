@@ -1032,6 +1032,31 @@ h2 em, h3 em, .sw.it > i { font-style: italic; color: var(--warm); }
 .vers a { color: var(--fg-soft); text-decoration: underline; text-underline-offset: 3px; }
 .vers [aria-current] { color: var(--warm); }
 
+/* ---- critique fixes ---- */
+/* messy-sheet errors readable in the light theme too */
+:root[data-theme="light"] .sc-sheet .bad { color: #b4123a; background: rgb(180 18 58 / 0.07); }
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) .sc-sheet .bad { color: #b4123a; background: rgb(180 18 58 / 0.07); } }
+:root[data-theme="light"] .fcap code { color: #b4123a; }
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) .fcap code { color: #b4123a; } }
+/* reveals arrive sooner and faster on tablets as well as phones */
+@media (max-width: 1024px) { .js .rv.in { transition-duration: 0.5s; transition-delay: 0s; } }
+/* the fly-through rooms fit a phone screen */
+@media (max-width: 760px) {
+  .fly-3d .scene { width: calc(100vw - 1.5rem); padding: 0.55rem; }
+  .sc-bar { margin-bottom: 0.5rem; font-size: 0.7rem; }
+  .sc-sheet table { font-size: 0.6rem; table-layout: fixed; }
+  .sc-sheet th, .sc-sheet td { padding: 0.5em 0.4em; overflow: hidden; text-overflow: clip; }
+  .sc-kpis { gap: 0.35rem; margin-bottom: 0.5rem; }
+  .sc-kpis div { padding: 0.5rem 0.55rem; }
+  .sc-kpis b { font-size: 1.35rem; }
+  .sc-kpis span { font-size: 0.68rem; line-height: 1.2; display: block; }
+  .sc-bars { height: 11rem; }
+  .sc-big { font-size: 3rem; }
+  .cmp-row .sc-big { font-size: 2.4rem; }
+}
+
+@media (max-width: 960px), (pointer: coarse) { .chip.copy { min-height: 44px; padding-inline: 0.9rem; } }
+
 /* ============================================================== print */
 @media print {
   @page { margin: 14mm; }
@@ -1898,7 +1923,7 @@ h2 em, h3 em, .sw.it > i { font-style: italic; color: var(--warm); }
       entries.forEach(function (en) {
         if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
       });
-    }, { rootMargin: matchMedia('(max-width: 560px)').matches ? '0px 0px 10% 0px' : '0px 0px -8% 0px', threshold: 0.01 });
+    }, { rootMargin: matchMedia('(max-width: 1024px)').matches ? '0px 0px 15% 0px' : '0px 0px -8% 0px', threshold: 0.01 });
     $$('.rv').forEach(function (el) { io.observe(el); });
   } else {
     $$('.rv').forEach(function (el) { el.classList.add('in'); });
@@ -2135,7 +2160,7 @@ h2 em, h3 em, .sw.it > i { font-style: italic; color: var(--warm); }
       var x = z < 0 ? side * a * 16 * sway : -side * a * 12 * sway;       // vw: rooms swing in from the side
       var ry = -side * Math.max(-1, Math.min(1, z / D)) * 16;
       var y = z < 0 ? a * 3 : -a * 4;
-      var o = z < 0 ? Math.max(0, 1 + z / (D * 1.15)) : Math.max(0, 1 - z / (D * 0.26));
+      var o = z < 0 ? Math.max(0, 1 + z / (D * 0.5)) : Math.max(0, 1 - z / (D * 0.26));   // the next room appears only as the camera nears it
       var sc = scenes[k];
       sc.style.transform = 'translate(-50%,-50%) translate3d(' + x.toFixed(2) + 'vw,' + y.toFixed(2) + 'vh,' + z.toFixed(1) + 'px) rotateY(' + ry.toFixed(2) + 'deg)';
       sc.style.opacity = o.toFixed(3);

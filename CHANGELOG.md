@@ -1,5 +1,15 @@
 # Changelog
 
+## v3.1 — November 2026
+
+Fixes from a cross-device check and a design critique.
+
+- **Fly-through on phones:** each room now fits the screen; the table, figures and labels are no longer cut off
+- **No ghost room:** the next room only appears as the camera approaches it, so nothing shows through the current one
+- **Tablets:** sections reveal sooner and faster while scrolling
+- **Contrast:** the error cells in the messy spreadsheet are readable in the light theme
+- **Touch:** the Copy button for the email is now 44px tall on touch screens
+
 ## v3.0 — November 2026
 
 An editorial redesign with a scroll-driven camera fly-through. Earlier versions stay online: [v1](v1.html) and [v2](v2.html).
