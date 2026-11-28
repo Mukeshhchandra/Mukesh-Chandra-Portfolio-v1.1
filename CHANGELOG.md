@@ -1,6 +1,29 @@
 # Changelog
 
-## Unreleased
+## v2.0 — November 2026
+
+A motion redesign, then a fix of every issue from a design critique (Impeccable: 23/32 before the fixes).
+
+### New
+- **Hero:** giant two-line name with echo trails, portrait landing with tool chips; "View my work" as the main action and a resume download link
+- **Data wash scene:** a messy spreadsheet (`#N/A`, duplicates, five date formats) becomes a clean dashboard as a scan bar sweeps across with scroll; the result shows 9 errors fixed, 2 duplicates removed, 5 → 1 date formats, on a chart with week labels and a target line
+- **Impact scene:** scroll-driven; bars rise, then 45+ stores, ~50% and ~35% each count up with a plain-English explanation
+- **"Let's talk" panel:** pick a role and position type, and your email app opens with the message already written; nothing is stored
+- **Resume PDF:** one page, generated from the print stylesheet
+- **Scroll motion:** headings rise, project cards settle, the timeline draws itself, skills pop in, "Let's talk." assembles
+
+### Fixed (from the critique)
+- Work section leads with the two LTIMindtree analytics programs, each with a Result block and a labelled chart; side builds follow
+- Career figures live in one place instead of six; shorter scroll-driven scenes
+- "Let's talk" stays in the header on phones and tablets; name above the photo on phones
+- Gradient text, section eyebrows and numbers, and glow halos removed; 12 px minimum for small labels; contrast fixes; heading order; Inter replaced with Hanken Grotesk
+- Plainer language ("M.S. in IT Management", "programs"), corrected timeline order, honest feedback in the contact panel
+- Detector findings: desktop 49 → 2, phone 112 → 3 (the remaining ones are intentional)
+
+### Look
+- Frosted glass with real backdrop blur, glossy sheens and crisp edges; solid glossy teal for buttons, bars and selected chips; themed scrollbars and caret
+
+## Earlier changes after v1.1
 
 ### Hero
 - The results card is now an interactive "My impact at LTIMindtree" panel: each result opens to explain what it means and how it was achieved, in plain words

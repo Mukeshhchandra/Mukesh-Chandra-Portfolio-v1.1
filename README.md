@@ -1,6 +1,6 @@
 # Mukesh Rudravaram — Portfolio
 
-**Version 1.1** · [Changelog](CHANGELOG.md) · [License](LICENSE)
+**Version 2.0** · [Changelog](CHANGELOG.md) · [License](LICENSE) · [Resume (PDF)](resume.pdf)
 
 Personal portfolio of **Naga Mukesh Chandra Naidu Rudravaram**, a Data & BI Analyst in the San Francisco Bay Area. SQL, Python and Power BI across retail, supply chain and sales analytics.
 
@@ -16,27 +16,30 @@ A single, self-contained web page: no framework, no build step, no tracking. Eve
 
 | Section | What it shows |
 |---|---|
-| **Hero** | Headline, availability, and a results card with three outcomes from LTIMindtree |
-| **Work** | Four projects; each card opens a full case study (problem, approach, stack, status, links) |
+| **Hero** | Name with an echo-trail entrance, portrait, role, and links to work, impact and the resume PDF |
+| **Data wash** | A messy spreadsheet becomes a clean dashboard as you scroll: a scan bar sweeps across and the captions change |
+| **Impact** | Scroll-driven scene: bars rise, then three results from LTIMindtree, each with a plain-English explanation |
+| **Work** | The two LTIMindtree analytics programs first, with results and labelled charts, then two side builds; each opens a full case study |
 | **About** | Short bio and key facts |
-| **Journey** | Timeline of experience and education |
+| **Journey** | Timeline of experience and education that draws itself as you scroll |
 | **Skills** | 44 skills tagged by where they were used: production, project or academic, with filters and a "Show evidence" switch |
-| **Resume** | Full resume with a "Quantified only" filter and **Save as PDF** |
-| **Contact** | Email, LinkedIn and GitHub |
+| **Resume** | Full resume with a "Quantified only" filter and a one-page **PDF download** |
+| **Contact** | A "Let's talk" panel that writes the email for you, plus LinkedIn and GitHub |
 
 ### Design and engineering
 
-- **Aurora glass theme:** frosted, translucent panels over slowly drifting colour light, in dark and light modes. Switching themes uses the View Transitions API for a circular reveal.
-- **Case studies with no JavaScript needed:** built on the native Popover API, with `@starting-style` for the open and close animation.
+- **Frosted, glossy glass:** real backdrop blur, light sheens and crisp edges over slowly drifting colour light, in dark and light modes. Switching themes uses the View Transitions API for a circular reveal.
+- **Scroll-driven scenes:** GSAP ScrollTrigger maps native scroll position to the data wash and Impact scenes; scrolling is never hijacked.
+- **Case studies and the contact panel need no JavaScript to open:** both are native popovers, with `@starting-style` for the slide and fade.
 - **Accessible:** skip link, visible focus rings, labelled controls, a keyboard-friendly mobile menu, and full support for `prefers-reduced-motion`.
 - **Works without JavaScript:** every section is readable with scripts off; JavaScript only adds filters, the theme switch and transitions.
 - **Responsive:** checked at 1440, 1024, 768, 390 and 320 px with no horizontal overflow and equal content edges.
-- **Print-ready resume:** a print stylesheet turns the Resume section into a clean one-document PDF.
-- **Light:** about 95 KB of HTML plus one WebP photo; the only outside request is for Google Fonts (Sora, Inter, JetBrains Mono).
+- **Resume PDF:** [`resume.pdf`](resume.pdf) is generated from the page's own print stylesheet, so the PDF and the page never disagree.
+- **Light:** about 145 KB of HTML plus one WebP photo; outside requests are Google Fonts (Sora, Hanken Grotesk, JetBrains Mono) and GSAP from jsDelivr.
 
 ### Tech
 
-HTML5 · CSS (custom properties, `color-mix()`, `backdrop-filter`, container-free responsive grid) · vanilla JavaScript · Popover API · View Transitions API · IntersectionObserver
+HTML5 · CSS (custom properties, `color-mix()`, `backdrop-filter`, `@starting-style`, responsive grid) · vanilla JavaScript · GSAP + ScrollTrigger · Popover API · View Transitions API · IntersectionObserver
 
 ## Run it locally
 
@@ -61,6 +64,7 @@ The `.nojekyll` file tells GitHub Pages to serve the files exactly as they are.
 ```
 index.html                  the whole site: markup, styles and scripts
 images/mukesh-studio.webp   portrait used in the hero and About
+resume.pdf                  one-page resume, printed from the page
 docs/preview.jpg            screenshot used in this README
 docs/share.jpg              link-preview image for LinkedIn and other sites
 CHANGELOG.md                what changed in each version
