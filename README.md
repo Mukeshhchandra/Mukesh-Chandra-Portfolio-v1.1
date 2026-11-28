@@ -1,6 +1,6 @@
 # Mukesh Rudravaram — Portfolio
 
-**Version 2.0** · [Changelog](CHANGELOG.md) · [License](LICENSE) · [Resume (PDF)](resume.pdf)
+**Version 3.0** · [v1](https://mukeshhchandra.github.io/Mukesh-Chandra-Portfolio-v1.1/v1.html) · [v2](https://mukeshhchandra.github.io/Mukesh-Chandra-Portfolio-v1.1/v2.html) · [Changelog](CHANGELOG.md) · [License](LICENSE) · [Resume (PDF)](resume.pdf)
 
 Personal portfolio of **Naga Mukesh Chandra Naidu Rudravaram**, a Data & BI Analyst in the San Francisco Bay Area. SQL, Python and Power BI across retail, supply chain and sales analytics.
 
@@ -17,8 +17,7 @@ A single, self-contained web page: no framework, no build step, no tracking. Eve
 | Section | What it shows |
 |---|---|
 | **Hero** | Name with an echo-trail entrance, portrait, role, and links to work, impact and the resume PDF |
-| **Data wash** | A messy spreadsheet becomes a clean dashboard as you scroll: a scan bar sweeps across and the captions change |
-| **Impact** | Scroll-driven scene: bars rise, then three results from LTIMindtree, each with a plain-English explanation |
+| **Fly-through** | Scroll moves a camera through five rooms: messy sheet, clean-up, dashboard, 45+ stores, faster reporting; a glass caption explains each one |
 | **Work** | The two LTIMindtree analytics programs first, with results and labelled charts, then two side builds; each opens a full case study |
 | **About** | Short bio and key facts |
 | **Journey** | Timeline of experience and education that draws itself as you scroll |
@@ -29,13 +28,14 @@ A single, self-contained web page: no framework, no build step, no tracking. Eve
 ### Design and engineering
 
 - **Frosted, glossy glass:** real backdrop blur, light sheens and crisp edges over slowly drifting colour light, in dark and light modes. Switching themes uses the View Transitions API for a circular reveal.
-- **Scroll-driven scenes:** GSAP ScrollTrigger maps native scroll position to the data wash and Impact scenes; scrolling is never hijacked.
+- **Editorial type:** Instrument Serif headings with warm italic accents over a cool night palette.
+- **Scroll-driven fly-through:** GSAP ScrollTrigger maps native scroll position to a 3D camera path; only transforms and opacity change per frame, and scrolling is never hijacked.
 - **Case studies and the contact panel need no JavaScript to open:** both are native popovers, with `@starting-style` for the slide and fade.
 - **Accessible:** skip link, visible focus rings, labelled controls, a keyboard-friendly mobile menu, and full support for `prefers-reduced-motion`.
 - **Works without JavaScript:** every section is readable with scripts off; JavaScript only adds filters, the theme switch and transitions.
 - **Responsive:** checked at 1440, 1024, 768, 390 and 320 px with no horizontal overflow and equal content edges.
 - **Resume PDF:** [`resume.pdf`](resume.pdf) is generated from the page's own print stylesheet, so the PDF and the page never disagree.
-- **Light:** about 145 KB of HTML plus one WebP photo; outside requests are Google Fonts (Sora, Hanken Grotesk, JetBrains Mono) and GSAP from jsDelivr.
+- **Light:** about 145 KB of HTML plus one WebP photo; outside requests are Google Fonts (Instrument Serif, Sora, Hanken Grotesk, JetBrains Mono) and GSAP from jsDelivr.
 
 ### Tech
 
@@ -62,7 +62,9 @@ The `.nojekyll` file tells GitHub Pages to serve the files exactly as they are.
 ## Repository structure
 
 ```
-index.html                  the whole site: markup, styles and scripts
+index.html                  the live site (v3): markup, styles and scripts
+v3.html                     the same page, kept under its version name
+v2.html, v1.html            earlier versions, kept as they were
 images/mukesh-studio.webp   portrait used in the hero and About
 resume.pdf                  one-page resume, printed from the page
 docs/preview.jpg            screenshot used in this README

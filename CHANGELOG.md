@@ -1,5 +1,20 @@
 # Changelog
 
+## v3.0 — November 2026
+
+An editorial redesign with a scroll-driven camera fly-through. Earlier versions stay online: [v1](v1.html) and [v2](v2.html).
+
+### New
+- **Fly-through:** one scene replaces the v2 data-wash and Impact scenes. As you scroll, the camera moves through five rooms: the raw sheet, the clean-up, the dashboard, 45+ stores, and faster reporting. A glass caption card for each room explains it in plain words
+- **Editorial type:** Instrument Serif for the name and headings, with the last word of each heading in warm italic
+- **Warm and cool light:** warm amber accents and room light against the cool night background
+- **Version links** in the footer; `v1.html`, `v2.html` and `v3.html` are kept side by side, and `index.html` is v3
+
+### Faster
+- The 55-cell animated chart and its per-frame layout work are gone. The fly-through moves five panels using only transforms and opacity, with scroll smoothing
+- The two scroll scenes (520vh of scrolling) became one (560vh on desktop, 480vh on phones) and are no longer turned off on phones
+- About 140 lines of scene CSS and JavaScript removed
+
 ## v2.0 — November 2026
 
 A motion redesign, then a fix of every issue from a design critique (Impeccable: 23/32 before the fixes).
